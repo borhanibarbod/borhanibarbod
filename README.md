@@ -35,3 +35,28 @@ I added FiLM conditioning and gated skip connections to NAFNet so photographers 
 | Data and vision | pandas, NumPy, OpenCV |
 | Cloud and containers | Docker, AWS, Azure, Google Cloud |
 | Development | Git, VS Code, Jupyter, Google Colab |
+
+## Certifications
+
+<a href="https://www.credly.com/badges/83e02287-370f-47b3-9337-d34ba0651f8c"><img src="https://images.credly.com/images/973d7ca2-c74e-4f2c-8be8-80b32bbe18f3/Coursera_20IBM_20Deep_20Learning_20with_20PyTorch_20Keras_20and_20Tensorflow_20Prof_20Cert.png" width="80" alt="IBM Deep Learning Professional Certificate"></a> <a href="https://www.credly.com/badges/6c8bfe3f-e0ee-4147-98cc-24dc3f0afc94"><img src="https://images.credly.com/images/991fd896-341b-4da6-9e09-4e099ce88abe/image.png" width="80" alt="Machine Learning Capstone"></a> <a href="https://www.credly.com/badges/ba1be2f1-00c3-4766-903d-ca697450bdb7"><img src="https://images.credly.com/images/3e91c6f6-1d05-4b40-9005-4344e35edaff/Coursera_20Advanced_20Deep_20Learning_20Specialist.png" width="80" alt="Advanced Deep Learning Specialist"></a> <a href="https://www.credly.com/badges/f17c2d97-05b4-4702-b6a8-64eadf5c54f5"><img src="https://images.credly.com/images/b480dfb3-5387-491d-a8db-0e01ad620b51/Coursera_20Deep_20Learning_20with_20PyTorch.png" width="80" alt="Deep Learning with PyTorch"></a>
+
+| Credential | Institution | Completed |
+| --- | --- | --- |
+| [Deep Learning with PyTorch, Keras and TensorFlow Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/OEOVMBYLDGXW) | IBM | May 2026 |
+| [Machine Learning Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/NOHV4WUKQJ99) | IBM | Dec 2025 |
+| [Explainable AI (XAI) Specialization](https://www.coursera.org/account/accomplishments/specialization/VWO9F1GECNIW) | Duke University | Dec 2025 |
+
+<details>
+<summary>Additional coursework and certificates (7)</summary>
+
+- [Migrating a Monolithic Website to Microservices on Google Kubernetes Engine](https://www.coursera.org/account/accomplishments/verify/RGFFSNCPVORN) · Google Cloud
+- [Inferential Statistics](https://www.coursera.org/account/accomplishments/verify/MFYJI9IZ9BKB) · Duke University
+- [Microservice Architectures](https://www.coursera.org/account/accomplishments/verify/F07T4DILGCYQ) · Vanderbilt University
+- [Building HTTP APIs with Spring](https://www.coursera.org/account/accomplishments/verify/02U8HWGQ0KR9) · Vanderbilt University
+- [Introduction to Microsoft Azure Cloud Services](https://www.coursera.org/account/accomplishments/verify/FATWCMADI08A) · Microsoft
+- [Build Intelligent AI Agents with GenAI](https://www.coursera.org/account/accomplishments/verify/U71Y3661LGHO) · Starweaver
+- [Functional Programming with Java and Threads](https://www.coursera.org/account/accomplishments/verify/GD4LYRF8NKOD) · Vanderbilt University
+
+</details>
+
+[View all badges on Credly](https://www.credly.com/users/barbod-borhani)
