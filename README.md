@@ -16,7 +16,7 @@ In our evaluation on 13,078 SLURP recordings, fine-tuning Whisper reduced the wo
 
 ### [NAFNet-Alpha](https://github.com/borhanibarbod/NAFNet-Alpha)
 
-I built a smartphone photo denoiser that lets you choose how much grain to keep. I added FiLM conditioning and gated skip connections to NAFNet. At maximum denoising, the model reached **42.60 dB PSNR** on 1,000 patches from an internal SIDD validation set.
+I built a smartphone photo denoiser that lets you choose how much grain to keep. I added FiLM conditioning and gated skip connections to NAFNet. At maximum denoising, the model reached **42.60 dB PSNR** on 800 patches from an internal SIDD validation set.
 
 [Compare sample photos](https://github.com/borhanibarbod/NAFNet-Alpha#results) · [Download the model](https://github.com/borhanibarbod/NAFNet-Alpha/releases/tag/v1.0)
 
