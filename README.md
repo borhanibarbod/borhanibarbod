@@ -12,7 +12,7 @@ I’m interested in how models perform outside the training environment and how 
 
 Our team built a Windows application for finding files and launching programs by voice. I prepared the audio data, [fine-tuned Whisper](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/b7eb071c5f515214d6370e46dac7b552bc60d787), and worked on the [desktop app and installer](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/fdb553146ad52f6076397752096d66ecdb21b777).
 
-On 13,078 SLURP recordings, fine-tuning reduced the word error rate from **17.67% to 10.39%**.
+I compared [Whisper before and after fine-tuning](https://github.com/borhanibarbod/whisper-command-asr) on commands and conversational speech. Word error rate fell from **17.67% to 10.39%** on SLURP and rose from **23.46% to 25.45%** on EdAcc.
 
 ### [NAFNet-Alpha](https://github.com/borhanibarbod/NAFNet-Alpha)
 
