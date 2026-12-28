@@ -1,8 +1,6 @@
 # Barbod Borhani
 
-I’m a final-year AI Engineering student at Bahçeşehir University in Istanbul. I work on applied machine learning, from fine-tuning speech recognition models to building tools for smartphone photography.
-
-I’m interested in how models perform outside the training environment and how to make them fast enough for everyday use.
+I’m a final-year AI Engineering student at Bahçeşehir University in Istanbul. I build tools for speech recognition and smartphone photography. I’m especially interested in how well they work on everyday hardware.
 
 🟢 **Open to AI engineering and machine learning roles** · [LinkedIn](https://www.linkedin.com/in/barbod-borhani-07a1422a5/) · [Email](mailto:borhanibarbod@gmail.com)
 
@@ -12,17 +10,17 @@ I’m interested in how models perform outside the training environment and how 
 
 Our team built a Windows application for finding files and launching programs by voice. I prepared the audio data, [fine-tuned Whisper](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/b7eb071c5f515214d6370e46dac7b552bc60d787), and worked on the [desktop app and installer](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/fdb553146ad52f6076397752096d66ecdb21b777).
 
-I compared [Whisper before and after fine-tuning](https://github.com/borhanibarbod/whisper-command-asr) on commands and conversational speech. Word error rate fell from **17.67% to 10.39%** on SLURP and rose from **23.46% to 25.45%** on EdAcc.
+I compared [the original and fine-tuned Whisper models](https://github.com/borhanibarbod/whisper-command-asr) on commands and conversational speech. Word error rate fell from **17.67% to 10.39%** on SLURP and rose from **23.46% to 25.45%** on EdAcc.
 
 ### [NAFNet-Alpha](https://github.com/borhanibarbod/NAFNet-Alpha)
 
-I added FiLM conditioning and gated skip connections to NAFNet so photographers can adjust how much grain to keep with a single control. At maximum denoising, the model reached **42.60 dB PSNR** on 800 patches from an internal SIDD validation set.
+I adapted NAFNet so photographers can choose how much grain to keep in a photo. At the strongest setting, the model reached **42.60 dB PSNR** on 800 patches from my internal SIDD validation set.
 
 [Compare sample photos](https://github.com/borhanibarbod/NAFNet-Alpha#results) · [Download the model](https://github.com/borhanibarbod/NAFNet-Alpha/releases/tag/v1.0)
 
 ## Current research
 
-**When is retrieval worth the extra latency?** For my capstone, I’m working on a router that decides whether a language model should retrieve documents or answer directly. Our goal is to reduce latency and cost while preserving answer quality.
+My capstone explores when a language model needs to look up documents before answering. I’m working on a router that makes that decision for each question to reduce response time and cost.
 
 ## Tools I’ve used
 
