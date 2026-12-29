@@ -12,6 +12,12 @@ Our team built a Windows application for finding files and launching programs by
 
 I compared [the original and fine-tuned Whisper models](https://github.com/borhanibarbod/whisper-command-asr) on commands and conversational speech. Word error rate fell from **17.67% to 10.39%** on SLURP and rose from **23.46% to 25.45%** on EdAcc.
 
+### [FastTranscriber](https://github.com/borhanibarbod/FastTranscriber)
+
+I built a Windows desktop app to turn recorded classes into text for study notes. It runs Whisper locally with CPU and NVIDIA CUDA support and exports transcripts and subtitles. One test processed approximately 24 minutes of audio in **23.39 seconds (61.66× real time)**.
+
+[Download for Windows](https://github.com/borhanibarbod/FastTranscriber/releases/download/v0.8.7/FastTranscriber-0.8.7-Setup.exe) · [User guide](https://github.com/borhanibarbod/FastTranscriber/blob/main/docs/USER_GUIDE.md)
+
 ### [NAFNet-Alpha](https://github.com/borhanibarbod/NAFNet-Alpha)
 
 I adapted NAFNet so photographers can choose how much grain to keep in a photo. At the strongest setting, the model reached **42.60 dB PSNR** on 800 patches from my internal SIDD validation set.
