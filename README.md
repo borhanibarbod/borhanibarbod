@@ -16,7 +16,7 @@ I compared [the original and fine-tuned Whisper models](https://github.com/borha
 
 I built a Windows desktop app to turn recorded classes into text for study notes. It runs Whisper locally with CPU and NVIDIA CUDA support and exports transcripts and subtitles. One test processed approximately 24 minutes of audio in **23.39 seconds (61.66× real time)**.
 
-[Download for Windows](https://github.com/borhanibarbod/FastTranscriber/releases/download/v0.8.7/FastTranscriber-0.8.7-Setup.exe) · [User guide](https://github.com/borhanibarbod/FastTranscriber/blob/main/docs/USER_GUIDE.md)
+[Latest Windows release](https://github.com/borhanibarbod/FastTranscriber/releases/latest) · [User guide](https://github.com/borhanibarbod/FastTranscriber/blob/main/docs/USER_GUIDE.md)
 
 ### [NAFNet-Alpha](https://github.com/borhanibarbod/NAFNet-Alpha)
 
@@ -26,7 +26,7 @@ I adapted NAFNet so photographers can choose how much grain to keep in a photo. 
 
 ### [MotionSense](https://github.com/borhanibarbod/motionsense)
 
-I built a human activity recognition system with SVM, PCA, ONNX inference, FastAPI and an interactive sensor analysis workbench. The polynomial SVM achieved **96.37% accuracy** on the official UCI HAR test partition. Both ONNX exports matched all 10,299 recorded scikit-learn predictions.
+I built a human activity recognition system with SVM, PCA, ONNX inference, FastAPI and an interactive sensor analysis workbench. The polynomial SVM achieved **96.37% accuracy** on the official UCI HAR test partition. Both ONNX exports matched all 10,299 recorded scikit-learn predictions. The official test partition had been explored in prior coursework; see the [evaluation protocol](https://github.com/borhanibarbod/motionsense/blob/main/docs/PROTOCOL.md) for the methodology.
 
 ### [Premium Interface Engineering](https://github.com/borhanibarbod/premium-interface-engineering)
 
