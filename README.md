@@ -1,6 +1,6 @@
 # Barbod Borhani
 
-I’m a final-year AI Engineering student at Bahçeşehir University in Istanbul. I build tools for speech recognition and smartphone photography. I’m especially interested in how well they work on everyday hardware.
+I’m a final-year AI Engineering student at Bahçeşehir University in Istanbul, interested in applied machine learning and efficient AI systems. I build and evaluate tools for speech recognition, image restoration, sensor analysis and AI-assisted software development. I’m especially interested in how well these systems work on everyday hardware.
 
 🟢 **Open to AI engineering and machine learning roles** · [LinkedIn](https://www.linkedin.com/in/barbod-borhani-07a1422a5/) · [Email](mailto:borhanibarbod@gmail.com)
 
@@ -24,6 +24,22 @@ I adapted NAFNet so photographers can choose how much grain to keep in a photo. 
 
 [Compare sample photos](https://github.com/borhanibarbod/NAFNet-Alpha#results) · [Download the model](https://github.com/borhanibarbod/NAFNet-Alpha/releases/tag/v1.0)
 
+### [MotionSense](https://github.com/borhanibarbod/motionsense)
+
+I built a human activity recognition system with SVM, PCA, ONNX inference, FastAPI and an interactive sensor analysis workbench. The polynomial SVM achieved **96.37% accuracy** on the official UCI HAR test partition. Both ONNX exports matched all 10,299 recorded scikit-learn predictions.
+
+### [Premium Interface Engineering](https://github.com/borhanibarbod/premium-interface-engineering)
+
+I developed an open-source AI agent skill for evidence-based design decisions, frontend engineering, motion design and interface auditing. It includes a structured decision protocol, reference catalog and three Python utilities. All eight unit tests passed on Python 3.10 and 3.13 in GitHub Actions.
+
+[Release v1.0.0](https://github.com/borhanibarbod/premium-interface-engineering/releases/tag/v1.0.0)
+
+### Bookstore on Kubernetes
+
+I built a containerized Flask REST API with MongoDB and extended it with a React interface, Prometheus, Grafana and Kubernetes autoscaling. The advanced version completed **139,437 successful HTTP requests with zero errors** across four stages of a local synthetic load test.
+
+[Core API](https://github.com/borhanibarbod/bookstore-kubernetes) · [Advanced application](https://github.com/borhanibarbod/bookstore-kubernetes-advanced)
+
 ## Current research
 
 My capstone explores when a language model needs to look up documents before answering. I’m working on a router that makes that decision for each question to reduce response time and cost.
@@ -37,7 +53,9 @@ My capstone explores when a language model needs to look up documents before ans
 | Programming | Python, C++, Java, SQL |
 | Machine learning | PyTorch, TensorFlow, scikit-learn, Hugging Face |
 | Data and vision | pandas, NumPy, OpenCV |
-| Cloud and containers | Docker, AWS, Azure, Google Cloud |
+| APIs and applications | FastAPI, Flask, React, MongoDB |
+| Cloud and containers | Docker, Kubernetes, AWS, Azure, Google Cloud |
+| Inference and monitoring | ONNX Runtime, Prometheus, Grafana |
 | Development | Git, VS Code, Jupyter, Google Colab |
 
 ## Certifications
