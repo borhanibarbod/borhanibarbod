@@ -2,7 +2,7 @@
 
 I’m a final-year AI Engineering student at Bahçeşehir University in Istanbul, interested in applied machine learning and efficient AI systems. I build and evaluate tools for speech recognition, image restoration, sensor analysis and AI-assisted software development. I’m especially interested in how well these systems work on everyday hardware.
 
-🟢 **Open to AI engineering and machine learning roles** · [LinkedIn](https://www.linkedin.com/in/barbod-borhani-07a1422a5/) · [Email](mailto:borhanibarbod@gmail.com)
+🟢 **Open to AI engineering and machine learning roles** · [Portfolio](https://borhanibarbod.github.io/) · [LinkedIn](https://www.linkedin.com/in/barbod-borhani-07a1422a5/) · [Email](mailto:borhanibarbod@gmail.com)
 
 ## Selected projects
 
